@@ -1,0 +1,33 @@
+{
+  "name": "Voices of Humanity",
+  "description": "A global feed highlighting the most emotional, real, and humanitarian stories — hope, loss, rebuilding, survival.",
+  "avatar": "https://i.imgur.com/aYkPqgJ.png",
+  "author": "did:YOUR_DID_HERE",
+
+  "filter": {
+    "any": [
+      { "match": "story" },
+      { "match": "real" },
+      { "match": "truth" },
+      { "match": "family" },
+      { "match": "brothers" },
+      { "match": "lost" },
+      { "match": "pain" },
+      { "match": "hope" },
+      { "match": "help" },
+      { "match": "relief" },
+      { "match": "survived" },
+      { "match": "war" },
+      { "match": "homeless" },
+      { "match": "donate" },
+      { "match": "please" },
+      { "match": "support" },
+      { "match": "suffering" }
+    ]
+  },
+
+  "sort": {
+    "by": "recent",
+    "direction": "desc"
+  }
+}
